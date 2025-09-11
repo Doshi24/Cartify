@@ -5,8 +5,8 @@ import {login, siginup} from '../controller/Auth.contoller.js'
 // router decalaration
 const router = express.Router();
 
-router.route('/siginup').post(siginup)
-router.route('/login').post(login)
+router.route('/').get(siginup)
+router.route('/').post(login)
 
 
 export default router;

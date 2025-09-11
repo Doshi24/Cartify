@@ -10,7 +10,9 @@ main.use(cors())
 
 //import routes
 import router from './routes/auth.route.js';
+import prouter from './routes/product.route.js';
 main.use('/api/auth',router)
+main.use('/api/products',prouter)
 //route use 
 
 
